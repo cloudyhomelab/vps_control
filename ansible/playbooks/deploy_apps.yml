@@ -11,6 +11,9 @@
     # How often `podman auto-update` checks the registry for the AutoUpdate=registry containers
     podman_auto_update_oncalendar: "*-*-* 0/2:00:00"
 
+    # Leave every app in systemd's default slice rather than a shared, resource-capped one
+    systemd_app_slice: system
+
   roles:
     # Deploy the shared network first so it exists before any container that
     # joins it (Network=web.network) is started.
