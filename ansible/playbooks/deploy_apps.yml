@@ -70,6 +70,14 @@
       systemd_app_health_cmd: "wget -qO /dev/null http://127.0.0.1:8000/ || exit 1"
 
     - role: binarycodes.homelab.systemd_app
+      systemd_app_kind: inline
+      systemd_app_name: browser-games
+      systemd_app_image: docker.io/binarycodes/browser-games:latest
+      systemd_app_domain: games.cloudyhome.org
+      systemd_app_port: 80
+      systemd_app_health_cmd: "wget -qO /dev/null http://127.0.0.1:80/ || exit 1"
+
+    - role: binarycodes.homelab.systemd_app
       systemd_app_kind: source
       systemd_app_name: gatus
       systemd_app_enable_units:

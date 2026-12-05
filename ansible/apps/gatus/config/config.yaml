@@ -49,3 +49,11 @@ endpoints:
     conditions:
       - "[STATUS] == 200"
       - "[CERTIFICATE_EXPIRATION] > 72h"
+
+  - name: browser-games
+    group: apps
+    url: https://games.cloudyhome.org/
+    interval: 60s
+    conditions:
+      - "[STATUS] == 200"
+      - "[CERTIFICATE_EXPIRATION] > 72h"
