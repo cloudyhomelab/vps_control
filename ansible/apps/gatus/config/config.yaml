@@ -57,3 +57,11 @@ endpoints:
     conditions:
       - "[STATUS] == 200"
       - "[CERTIFICATE_EXPIRATION] > 72h"
+
+  - name: creative-portfolio
+    group: apps
+    url: https://sujoykd.com/
+    interval: 60s
+    conditions:
+      - "[STATUS] == 200"
+      - "[CERTIFICATE_EXPIRATION] > 72h"
