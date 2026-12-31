@@ -34,7 +34,7 @@
       systemd_app_image: docker.io/binarycodes/calculators:latest
       systemd_app_domain: calc.cloudyhome.org
       systemd_app_env:
-        FORWARD_HEADERS_STRATEGY: native
+        FORWARD_HEADERS_STRATEGY: web-server
       systemd_app_health_cmd: "wget -qO /dev/null http://127.0.0.1:8080/ || exit 1"
 
     - role: binarycodes.homelab.systemd_app
