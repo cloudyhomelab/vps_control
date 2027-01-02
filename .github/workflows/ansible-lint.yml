@@ -7,7 +7,7 @@ on:
   pull_request:
     paths:
       - 'ansible/**'
-      - '.github/workflows/ansible-lint.yml'
+      - '.github/workflows/**'
   workflow_dispatch:
 
 # A superseded PR push is worth cancelling: this touches no host and only the newest
