@@ -1,0 +1,24 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "enabledManagers": ["github-actions"],
+  "dependencyDashboard": {
+    "enabled": true
+  },
+  "semanticCommits": "enabled",
+  "platformCommit": "enabled",
+  "minimumReleaseAge": "3 days",
+  "schedule": ["* * 1 * *"],
+  "packageRules": [
+    {
+      "description": "one PR for all actions, majors in their own: with a handful of pins, separate PRs are more review overhead than signal",
+      "matchManagers": ["github-actions"],
+      "groupName": "github-actions"
+    },
+    {
+      "description": "everything but majors; merge once the required lint check passes",
+      "matchManagers": ["github-actions"],
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest", "pinDigest"],
+      "automerge": true
+    }
+  ]
+}
